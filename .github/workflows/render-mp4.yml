@@ -29,7 +29,7 @@ jobs:
       - name: Install system dependencies (ffmpeg, browser dependencies)
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg libnss3 libnspr4 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libdbus-1-3 libgdk-pixbuf-xlib-2.0-0 libgtk-3-0 libgbm1 libasound2t64 libx11-xcb1 libxcomposite1 libxdamage1 libxrandr2 libxtst6 xdg-utils
+          sudo apt-get install -y ffmpeg libnss3 libnspr4 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libdbus-1-3 libgdk-pixbuf-xlib-2.0-0 libgtk-3-0 libgbm1 libasound2t64 libx11-xcb1 libxcomposite1 libxdamage1 libxrandr2 libxtst6 xdg-utils xvfb libgl1-mesa-dri libgl1-mesa-glx libosmesa6
 
       - name: Install Node.js packages
         env:
@@ -49,7 +49,7 @@ jobs:
         working-directory: .
 
       - name: Render Remotion composition to MP4
-        run: npx remotion render src/index.ts "${{ github.event.inputs.composition || 'Short' }}" out/video.mp4 --codec=h264 --crf=18
+        run: xvfb-run -a npx remotion render src/index.ts "${{ github.event.inputs.composition || 'Short' }}" out/video.mp4 --codec=h264 --crf=18 --gl=angle
         working-directory: .
 
       - name: Upload MP4 artifact
