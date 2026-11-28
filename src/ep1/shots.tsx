@@ -76,7 +76,7 @@ const Shot3Body: React.FC<{ dur: number }> = B((t, dur) => (
   <Street day cabs={[]}>
     <Box size={[20, 12, 8]} pos={[0, 0, -3]} color="#6b3a2a" emissive="#5a2a1a" emissiveIntensity={0.4} />
     <Toon spec={C.keeper} pose={{ armL: "cross", armR: "cross", eyes: "angry", mouth: "flat" }} pos={[3, 0, -2.5]} seed={1} />
-    <Toon spec={C.armstrong} pose={{ armL: "hold", prop: "wrench", eyes: "wide", mouth: "open" }} pos={[-3, 0, -2]} seed={2} />
+    <Toon spec={C.armstrong} pose={{ armL: "hold", prop: "newspaper", eyes: "wide", mouth: "open" }} pos={[-3, 0, -2]} seed={2} />
   </Street>
 ));
 
