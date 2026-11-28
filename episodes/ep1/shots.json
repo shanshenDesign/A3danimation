@@ -1,101 +1,34 @@
 [
- {
-  "id": 1,
-  "text": "London has these tiny green huts,"
- },
- {
-  "id": 2,
-  "text": "and you're not allowed to sit down and eat in them."
- },
- {
-  "id": 3,
-  "text": "Unless you drive a taxi."
- },
- {
-  "id": 4,
-  "text": "It all started on a snowy night in 1875.",
-  "say": "It all started on a snowy night in eighteen_seventy-five."
- },
- {
-  "id": 5,
-  "text": "A newspaper man called George Armstrong needed a ride home."
- },
- {
-  "id": 6,
-  "text": "The street was full of horse taxis."
- },
- {
-  "id": 7,
-  "text": "But there was no driver on any of them."
- },
- {
-  "id": 8,
-  "text": "They were all inside the pub, getting warm."
- },
- {
-  "id": 9,
-  "text": "You see, the rule was simple. If your taxi was parked, you had to stay with it."
- },
- {
-  "id": 10,
-  "text": "So when it was freezing, a driver had two choices."
- },
- {
-  "id": 11,
-  "text": "Sit outside and freeze."
- },
- {
-  "id": 12,
-  "text": "Or pay someone to watch his horse, and go to the pub."
- },
- {
-  "id": 13,
-  "text": "Most of them went to the pub."
- },
- {
-  "id": 14,
-  "text": "So Armstrong and some rich friends built them a little room, right next to their taxis."
- },
- {
-  "id": 15,
-  "text": "Hot food, hot tea, and three rules."
- },
- {
-  "id": 16,
-  "text": "No drinking. No gambling. No swearing."
- },
- {
-  "id": 17,
-  "text": "But there was a problem. The huts sat on the road."
- },
- {
-  "id": 18,
-  "text": "And nothing on the road could be bigger than a horse and cart."
- },
- {
-  "id": 19,
-  "text": "So they built them exactly that big."
- },
- {
-  "id": 20,
-  "text": "About twelve drivers, squeezed around one tiny table."
- },
- {
-  "id": 21,
-  "text": "They built 61 of them.",
-  "say": "They built sixty-one of them."
- },
- {
-  "id": 22,
-  "text": "13 are still standing today, and every single one is protected.",
-  "say": "Thirteen are still standing today, and every single one is protected."
- },
- {
-  "id": 23,
-  "text": "And if you don't drive a taxi? You can still buy a sandwich."
- },
- {
-  "id": 24,
-  "text": "You just have to eat it outside."
- }
+  {
+    "id": 1,
+    "text": "A giant tank of molasses burst in Boston, and the wave chased people down the street at thirty-five miles an hour."
+  },
+  {
+    "id": 2,
+    "text": "It was a warm January day in 1919, and a storage tank holding more than two million gallons of molasses had leaned over the North End waterfront for months."
+  },
+  {
+    "id": 3,
+    "text": "The steel sides creaked, the rivets popped, and no one from the United States Industrial Alcohol company seemed to notice or care until the temperature swung thirty degrees in an hour and the molasses suddenly surged forward like a living thing."
+  },
+  {
+    "id": 4,
+    "text": "A deep, tearing roar tore the air, and a wall of brown goo twenty-five feet high swept down Commercial Street, smashing the brick buildings and knocking the firefighters off their feet."
+  },
+  {
+    "id": 5,
+    "text": "Within minutes, twenty-one people were dead, and another one hundred and fifty were injured, some of them molasses-driven half a block through the air before slamming into the street."
+  },
+  {
+    "id": 6,
+    "text": "You see, the company had known the tank was faulty for months, had painted it brown to hide the leaks, and had ignored the rivets popping and the walls thinning all so they could keep selling the molasses for rum and processed food without the cost of repairs."
+  },
+  {
+    "id": 7,
+    "text": "The real reason the flood was so deadly was that the molasses was mixed with syrup and debris, making it thicker and harder to outrun, and the company's delay in calling for help meant that rescue crews arrived minutes late, stuck in the very same goo they were trying to save."
+  },
+  {
+    "id": 8,
+    "text": "And the company paid only thirty-five thousand dollars in fines—less than the cost of one day's molasses."
+  }
 ]
