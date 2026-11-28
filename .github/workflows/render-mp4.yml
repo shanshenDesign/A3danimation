@@ -48,8 +48,12 @@ jobs:
           node scripts/voice.mjs ${{ github.event.inputs.episode || 'ep1' }} am_adam 1.12
         working-directory: .
 
+      - name: Check GPU / GL status
+        run: xvfb-run -a npx remotion gpu
+        working-directory: .
+
       - name: Render Remotion composition to MP4
-        run: xvfb-run -a npx remotion render src/index.ts "${{ github.event.inputs.composition || 'Short' }}" out/video.mp4 --codec=h264 --crf=18 --gl=angle
+        run: xvfb-run -a npx remotion render src/index.ts "${{ github.event.inputs.composition || 'Short' }}" out/video.mp4 --codec=h264 --crf=18 --gl=swangle
         working-directory: .
 
       - name: Upload MP4 artifact
