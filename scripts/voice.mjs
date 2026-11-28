@@ -8,7 +8,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const ep = process.argv[2] || "ep1";
-const voice = process.argv[3] || "am_michael";
+const voice = process.argv[3] || "am_adam";
 const speed = Number(process.argv[4] || 1.12);
 const GAP = 0.06; // seconds between lines: these Shorts never pause
 const SR = 24000;
